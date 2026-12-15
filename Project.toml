@@ -22,7 +22,7 @@ TermInterface = "8ea1fca8-c5ef-4a55-8b96-4e9afe9c9a3c"
 [compat]
 Combinatorics = "1"
 LaTeXStrings = "1"
-Latexify = "0.16"
+Latexify = "0.16, 0.17"
 LinearAlgebra = "1.10"
 MacroTools = "0.5"
 ModelingToolkitBase = "1.36"
